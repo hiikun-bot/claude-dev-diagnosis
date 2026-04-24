@@ -1,0 +1,782 @@
+[
+  {
+    "id": "theme_001",
+    "title": "Gmail 自動仕分け bot",
+    "category": "efficiency",
+    "description": "受信メールを件名や送信元で自動分類するシンプルな自動化ツール。",
+    "tags": ["gmail", "automation", "beginner", "api", "time_saving"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 5,
+    "tech_stack_summary": "Node.js + Gmail API",
+    "best_for_types": ["takumi", "ken", "ka"],
+    "match_reason": {
+      "takumi": "毎日のメール処理を一度の設計で永遠に片付けたい、あなたの気質にピッタリです。",
+      "ken": "API の仕組みを学びながら、自分の効率化を実感できるテーマです。",
+      "ka": "チーム向けの共有ルール管理に発展させやすい、拡張性のあるテーマです。"
+    },
+    "initial_prompt": {
+      "pitch": "毎朝の受信箱チェックで消耗していませんか？件名やアドレスで自動仕分けする小さなツールを作れば、朝の 30 分が戻ってきます。",
+      "starter_prompt": "Gmail の未読メールを、件名や送信元アドレスで自動的にラベル分類する小さなツールを作りたいです。Node.js で、最小構成の動くコードから教えてもらえますか？未経験なので、1 ステップずつ進めてもらえるとうれしいです。",
+      "tips": [
+        "最初に『未経験なのでゆっくり教えて』と伝えると、丁寧なガイドをしてもらえます",
+        "動くものができたら『このプロジェクトの CLAUDE.md を作って』と頼むと、次に触るときに Claude Code がすぐ思い出してくれます",
+        "Google Cloud の認証は最初の関門。焦らず 1 回設定すれば他 API でも使えるようになります"
+      ]
+    }
+  },
+  {
+    "id": "theme_002",
+    "title": "家計簿 CLI",
+    "category": "efficiency",
+    "description": "ターミナルで支出を記録し、月次集計が一瞬で出る、自分専用の家計簿コマンド。",
+    "tags": ["cli", "beginner_friendly", "local_file", "self", "time_saving"],
+    "difficulty": 1,
+    "difficulty_label": "超入門",
+    "estimated_hours": 2,
+    "tech_stack_summary": "Node.js のみ（外部サービス不要）",
+    "best_for_types": ["takumi", "shi_try", "zen"],
+    "match_reason": {
+      "takumi": "小さくても完成度の高いツールを、計画的に作り切る気持ちよさが味わえます。",
+      "shi_try": "手元で試しながら機能を追加しやすい、実験しがいのあるテーマです。",
+      "zen": "シンプルな構造で、自分のコードの美しさを追求できます。"
+    },
+    "initial_prompt": {
+      "pitch": "家計簿アプリって続かないですよね。ターミナルから一言で記録できる自分専用 CLI を作れば、3 秒で完結します。",
+      "starter_prompt": "ターミナルから支出を記録できる家計簿 CLI を Node.js で作りたいです。`kakeibo add 500 昼食` みたいに使えて、月末に集計できる最小構成から教えてください。データは JSON ファイルに保存する形で OK です。",
+      "tips": [
+        "外部 API 不要なので、Node.js が入っていればすぐ始められます",
+        "完成して満足したら『このプロジェクトの CLAUDE.md を作って』と Claude Code に頼むと、後日の機能追加が楽になります",
+        "npm link でグローバルコマンド化すると、どこからでも `kakeibo` で呼び出せるようになります"
+      ]
+    }
+  },
+  {
+    "id": "theme_003",
+    "title": "会議議事録の自動要約",
+    "category": "efficiency",
+    "description": "録音音声を文字起こし → AI で要約 → Markdown 出力する議事録自動化。",
+    "tags": ["ai_api", "intermediate", "automation", "team", "time_saving"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 8,
+    "tech_stack_summary": "Python + Whisper + Claude API",
+    "best_for_types": ["ken", "kyou", "shi_master"],
+    "match_reason": {
+      "ken": "AI API と音声処理の技術を学びながら、実務に直結する便利ツールが作れます。",
+      "kyou": "チームの議事録作成をみんなで改善していく、共創型のテーマです。",
+      "shi_master": "ドキュメント化の知恵を仕組み化して、組織に展開できる価値があります。"
+    },
+    "initial_prompt": {
+      "pitch": "会議後の議事録作成、本当につらい作業ですよね。録音を投げるだけで要約が出る仕組みがあれば、会議のあと自由時間が生まれます。",
+      "starter_prompt": "Python で、会議の音声ファイル（mp3）を Whisper で文字起こしし、Claude API で Markdown の議事録に要約するスクリプトを作りたいです。入力フォルダに mp3 を置いて実行、出力フォルダに議事録が生まれる形で、最小構成から教えてください。",
+      "tips": [
+        "最初は短い 5 分程度の音声でテストすると、トライアンドエラーが速く回せます",
+        "要約の精度が気になってきたら『このプロジェクトの CLAUDE.md を作って』と頼み、プロンプト設計を育てる拠点にすると便利です",
+        "ffmpeg のインストールでつまずきがち。Mac なら brew、Windows は公式インストーラから"
+      ]
+    }
+  },
+  {
+    "id": "theme_004",
+    "title": "Slack リマインダー bot",
+    "category": "efficiency",
+    "description": "Slack に「30 分後に〇〇」と書くと時間通りに通知してくれる小さな bot。",
+    "tags": ["slack", "automation", "team", "intermediate", "api"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 4,
+    "tech_stack_summary": "Node.js + Slack Bolt",
+    "best_for_types": ["shitsu", "dou", "kyu"],
+    "match_reason": {
+      "shitsu": "思いついたらすぐ作って動かしたい、あなたの爆速スタイルに合います。",
+      "dou": "チームに小さく導入して反応を見る、実験のしがいがあるテーマです。",
+      "kyu": "みんなの『あ、忘れてた』を救う、救世主感のあるツールです。"
+    },
+    "initial_prompt": {
+      "pitch": "「後でやる」が永遠にやってこない問題、Slack 上で解決しませんか？自然な日本語で指示できる bot が作れます。",
+      "starter_prompt": "Slack で『@reminder 30 分後に会議』みたいにメンションすると、指定時刻に bot が通知を送る仕組みを Node.js + Slack Bolt で作りたいです。まずはローカル開発で動く最小構成から教えてください。自然言語の時刻表現のパースもサポートしたいです。",
+      "tips": [
+        "Slack のアプリ作成は最初にやることが多いので、一度経験しておくと他の連携にも応用できます",
+        "動くものができたら『このプロジェクトの CLAUDE.md を作って』と頼むと、機能追加のたびに方針がぶれません",
+        "Socket Mode を使うとローカル開発が楽。本番は Vercel などに置いて Webhook にするのが定番です"
+      ]
+    }
+  },
+  {
+    "id": "theme_005",
+    "title": "毎日の天気通知 LINE bot",
+    "category": "efficiency",
+    "description": "毎朝 7 時に今日の天気と降水確率を LINE に届ける超シンプル bot。",
+    "tags": ["line", "beginner_friendly", "automation", "time_saving", "notification"],
+    "difficulty": 1,
+    "difficulty_label": "超入門",
+    "estimated_hours": 3,
+    "tech_stack_summary": "Node.js + LINE Messaging API + 天気 API",
+    "best_for_types": ["shi_try", "dou", "shitsu"],
+    "match_reason": {
+      "shi_try": "小さく試せるサイズで、自動化の面白さを体感できる最初の 1 歩です。",
+      "dou": "家族やチームに広げると喜ばれる、実験として展開しやすいテーマです。",
+      "shitsu": "1 日で形になるスピード感が、あなたのスタイルに合っています。"
+    },
+    "initial_prompt": {
+      "pitch": "朝の身支度中、天気チェックに時間を取られていませんか？LINE で通知が来れば、スマホを見るだけで完了です。",
+      "starter_prompt": "毎朝 7 時に今日の天気と降水確率を自分の LINE に送る bot を Node.js で作りたいです。OpenWeatherMap の無料 API と LINE Messaging API を使って、最小構成のコードから教えてください。定期実行は GitHub Actions を想定しています。",
+      "tips": [
+        "LINE の Messaging API は無料枠で個人利用に十分です。最初のアカウント設定は画面通りに進めれば OK",
+        "形が見えてきたら『このプロジェクトの CLAUDE.md を作って』と頼んで、家族向け・通勤情報版など派生版の拠点にすると楽しいです",
+        "API キーは絶対にコードに直書きせず、.env ファイルに入れる癖を最初からつけましょう"
+      ]
+    }
+  },
+  {
+    "id": "theme_006",
+    "title": "請求書 PDF から金額抽出",
+    "category": "efficiency",
+    "description": "PDF 請求書から日付・金額・発行元を自動抽出して CSV にまとめるツール。",
+    "tags": ["pdf", "intermediate", "automation", "self", "ai_api"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 6,
+    "tech_stack_summary": "Python + pdfplumber + Claude API",
+    "best_for_types": ["ken", "shi_master", "takumi"],
+    "match_reason": {
+      "ken": "PDF 処理と AI の連携を学べる、研究テーマとしても楽しめます。",
+      "shi_master": "バックオフィス業務の自動化知見として、チームへ展開できる価値が生まれます。",
+      "takumi": "面倒な経理作業を一度の設計で永遠に片付ける、まさに『匠』仕事です。"
+    },
+    "initial_prompt": {
+      "pitch": "月末の請求書処理、同じ作業の繰り返しで消耗していませんか？PDF を放り込むだけで CSV ができあがれば、1 日分の時間が戻ってきます。",
+      "starter_prompt": "Python で、フォルダ内の請求書 PDF から日付・金額・発行元を抽出し、1 つの CSV にまとめるスクリプトを作りたいです。pdfplumber でテキストを取り、Claude API に構造化をお願いする流れで考えています。最小構成から教えてください。",
+      "tips": [
+        "PDF によってフォーマットがバラバラなのが課題。だからこそ AI に任せる価値があります",
+        "精度が上がってきたら『このプロジェクトの CLAUDE.md を作って』と頼むと、フォーマット別の工夫を記録する拠点になります",
+        "画像ベースの PDF は OCR が必要で別テクが要ります。まずはテキスト PDF だけで始めましょう"
+      ]
+    }
+  },
+  {
+    "id": "theme_007",
+    "title": "Google カレンダー予定サマリー",
+    "category": "efficiency",
+    "description": "今日のカレンダー予定を取得して Markdown アジェンダを生成するツール。",
+    "tags": ["google_api", "calendar", "beginner", "automation", "self"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 4,
+    "tech_stack_summary": "Node.js + Google Calendar API",
+    "best_for_types": ["takumi", "kan", "ka"],
+    "match_reason": {
+      "takumi": "毎朝のアジェンダ作成を、一度の設計で永遠に自動化できます。",
+      "kan": "自分の時間の使い方を観察・分析する、研究的なテーマでもあります。",
+      "ka": "チーム向け共有ダッシュボードへ発展させると、組織の架け橋になれます。"
+    },
+    "initial_prompt": {
+      "pitch": "朝イチの「今日って何あったっけ？」の 5 分、解消しませんか？カレンダーから Markdown のアジェンダが自動生成されれば、そのまま日報の冒頭にも使えます。",
+      "starter_prompt": "Google カレンダーから今日の予定を取得して、Markdown 形式のアジェンダを出力する Node.js スクリプトを作りたいです。OAuth 認証のところから、最小構成のコードを教えてください。終日イベントと時間指定イベントで表示を分けたいです。",
+      "tips": [
+        "Google Cloud の認証フローは、Gmail API など他の Google サービスでも共通で使えます",
+        "動くものができたら『このプロジェクトの CLAUDE.md を作って』と頼むと、週次アジェンダ版や共有版への拡張がしやすくなります",
+        "タイムゾーンは Asia/Tokyo を明示的に指定しないと、海外の予定とごちゃ混ぜになるので注意"
+      ]
+    }
+  },
+  {
+    "id": "theme_008",
+    "title": "Web サイト更新監視ツール",
+    "category": "efficiency",
+    "description": "指定した Web ページを定期チェックし、更新があったら通知するツール。",
+    "tags": ["web_scraping", "intermediate", "automation", "notification", "self"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 6,
+    "tech_stack_summary": "Node.js + Playwright + LINE Notify",
+    "best_for_types": ["ken", "shi_master", "kan"],
+    "match_reason": {
+      "ken": "Web 技術の基礎を学びながら、自分の情報収集を効率化できます。",
+      "shi_master": "情報収集の仕組みを体系化して、チームに展開できる価値があります。",
+      "kan": "特定データを観察し続ける、あなたの研究スタイルにマッチします。"
+    },
+    "initial_prompt": {
+      "pitch": "「あのサイト更新されたかな」と毎日チェックする癖、自動化しませんか？更新があった瞬間だけ通知が来れば、時間が生まれます。",
+      "starter_prompt": "Node.js + Playwright で、指定した URL 複数を 1 時間おきにチェックし、前回と内容が変わっていたら LINE Notify に通知を送るツールを作りたいです。監視対象は YAML で管理したいです。最小構成から教えてください。",
+      "tips": [
+        "監視頻度はサイト側に配慮して 1 時間に 1 回程度が目安。節度が大事です",
+        "作り込んでいく過程で『このプロジェクトの CLAUDE.md を作って』と頼むと、対象サイト別の設定ノウハウを蓄積できます",
+        "動的サイト（JavaScript で描画されるタイプ）にも対応できるのが Playwright の強みです"
+      ]
+    }
+  },
+  {
+    "id": "theme_009",
+    "title": "Instagram 投稿キャプション生成",
+    "category": "sns",
+    "description": "写真をアップするとキャプションとハッシュタグを AI が提案するツール。",
+    "tags": ["ai_api", "sns", "creative", "beginner", "expression"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 4,
+    "tech_stack_summary": "Next.js + Claude API (Vision)",
+    "best_for_types": ["sen", "honoo", "tou"],
+    "match_reason": {
+      "sen": "ひらめきの世界観を、AI がさらに広げてくれる表現ツールです。",
+      "honoo": "バズるキャプション作りを AI と一緒に加速できる、発信力強化の武器です。",
+      "tou": "コミュニティへの発信品質を底上げする実用ツールになります。"
+    },
+    "initial_prompt": {
+      "pitch": "投稿のキャプション、毎回ゼロから考えるの疲れますよね。写真を放り込めば 3 案提示されるツールがあれば、迷いが消えます。",
+      "starter_prompt": "Next.js + Claude API で、写真をアップロードすると Instagram 用のキャプション 3 案とハッシュタグ 10 個を生成する Web アプリを作りたいです。画像対応のためビジョン機能を使います。最小構成から教えてください。",
+      "tips": [
+        "Claude Sonnet 以上のモデルで画像対応です。モデル指定を忘れずに",
+        "自分のトーンが出てきたら『このプロジェクトの CLAUDE.md を作って』と頼むと、自分ブランドを育てる拠点になります",
+        "キャプション生成は好みが強く出る領域。プロンプトを毎日少しずつ調整するのが楽しいです"
+      ]
+    }
+  },
+  {
+    "id": "theme_010",
+    "title": "X ポストのアイデア生成 bot",
+    "category": "sns",
+    "description": "テーマを入れると X 用ポスト案を 5 パターン生成するシンプルツール。",
+    "tags": ["ai_api", "sns", "creative", "beginner", "expression"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 3,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["yuu", "sen", "honoo"],
+    "match_reason": {
+      "yuu": "遊び心でいろんな表現パターンを試せる、創作のおもちゃになります。",
+      "sen": "ひらめいたテーマを即座に複数案にできる、即興性を加速します。",
+      "honoo": "発信のネタ切れに悩まなくなる、バズ量産型の強い味方です。"
+    },
+    "initial_prompt": {
+      "pitch": "「何を投稿しよう…」で 30 分溶かしていませんか？テーマを放り込むだけで 5 案出るツールがあれば、迷いが消えます。",
+      "starter_prompt": "Next.js + Claude API で、テーマを入力すると X 向けのポスト案を 140 字以内で 5 パターン生成する Web アプリを作りたいです。各案に『カジュアル』『まじめ』などのトーンタグを付けたいです。最小構成から教えてください。",
+      "tips": [
+        "140 字制限は Claude に『厳密に 140 字以内』と強調して伝えると守られやすくなります",
+        "よく使う切り口が見えてきたら『このプロジェクトの CLAUDE.md を作って』と頼んで、自分のスタイルを記録する拠点にしましょう",
+        "気に入った案は LocalStorage に残す機能をつけると、あとで見返せて便利です"
+      ]
+    }
+  },
+  {
+    "id": "theme_011",
+    "title": "ブログ記事の下書き生成",
+    "category": "sns",
+    "description": "タイトルと箇条書きメモから 2000 字のブログ下書きを生成するツール。",
+    "tags": ["ai_api", "sns", "creative", "intermediate", "expression"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 5,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["sou", "kan", "zen"],
+    "match_reason": {
+      "sou": "黙々と作品を紡ぐあなたの執筆リズムを、AI がしっかり支えます。",
+      "kan": "発信内容の観察・分析を深める、リサーチ系ライターの味方です。",
+      "zen": "自分の思考を丁寧に文章化するプロセスを、AI が伴走します。"
+    },
+    "initial_prompt": {
+      "pitch": "ブログを書くハードル、「最初の 1 文」ですよね。箇条書きメモから下書きが生まれれば、編集者気分で仕上げるだけです。",
+      "starter_prompt": "Next.js + Claude API で、タイトル + 要点の箇条書きを入力すると 2000 字程度のブログ下書きを Markdown で生成するツールを作りたいです。プレビュー付きで、ダウンロードもできる形で、最小構成から教えてください。",
+      "tips": [
+        "生成後は必ず自分の言葉で編集を。AI の下書きをそのまま出すと味が失われます",
+        "文体が定まってきたら『このプロジェクトの CLAUDE.md を作って』と頼み、自分の執筆スタイルを Claude と共有する拠点にすると効率的です",
+        "max_tokens を 4000 程度に設定しておくと、途中で切れる事故が減ります"
+      ]
+    }
+  },
+  {
+    "id": "theme_012",
+    "title": "YouTube 動画タイトル提案",
+    "category": "sns",
+    "description": "動画の内容を要約するとクリックしたくなるタイトル案を 10 個生成。",
+    "tags": ["ai_api", "sns", "creative", "beginner"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 3,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["tou", "kan", "honoo"],
+    "match_reason": {
+      "tou": "動画の魅力を最大限に引き出すコピーライティングを、AI がサポートします。",
+      "kan": "バズるタイトルの傾向を研究しながら試せる、観察派のあなた向け。",
+      "honoo": "クリックさせるインパクトを AI と追求できる、発信力強化ツールです。"
+    },
+    "initial_prompt": {
+      "pitch": "YouTube のタイトルで視聴数が 3 倍変わります。動画内容を放り込むだけで 10 案並ぶツールがあれば、選ぶだけの作業になります。",
+      "starter_prompt": "Next.js + Claude API で、動画内容の要約を入力すると YouTube 向けタイトル 10 案を生成する Web アプリを作りたいです。各案に『煽り』『知的好奇心』『お得感』などの狙いタグを付けたいです。最小構成から教えてください。",
+      "tips": [
+        "文字数は YouTube の推奨 30〜60 字の範囲に収める指示を Claude に伝えましょう",
+        "効果があったタイトルの傾向が見えてきたら『このプロジェクトの CLAUDE.md を作って』と頼んで、成功パターンを蓄積していくと精度が上がります",
+        "お気に入り機能を LocalStorage で付けるだけで、過去の良い案を振り返れるのが便利です"
+      ]
+    }
+  },
+  {
+    "id": "theme_013",
+    "title": "ハッシュタグ生成ツール",
+    "category": "sns",
+    "description": "投稿内容を入れるだけで最適なハッシュタグを 10 個提案する超シンプルツール。",
+    "tags": ["ai_api", "sns", "creative", "beginner_friendly", "expression"],
+    "difficulty": 1,
+    "difficulty_label": "超入門",
+    "estimated_hours": 2,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["sen", "honoo", "yuu"],
+    "match_reason": {
+      "sen": "ひらめきをスパイスにする、一瞬で形になる爽快なテーマです。",
+      "honoo": "発信の最後のひと押しを効率化できる、時短ツールになります。",
+      "yuu": "短時間で完成する、遊び感覚で作れるサイズです。"
+    },
+    "initial_prompt": {
+      "pitch": "ハッシュタグ選び、毎回 5 分かけていませんか？投稿内容を入れるだけで 10 個提案されるツールがあれば、1 秒で解決します。",
+      "starter_prompt": "Next.js + Claude API で、投稿文を入力すると相性の良いハッシュタグを 10 個提案する Web アプリを作りたいです。ハッシュタグごとに『読者層』や『リーチ感』のヒントも返したいです。最小構成から教えてください。",
+      "tips": [
+        "超入門テーマなので、まずはこれで『AI Web アプリを作る』感覚を掴むのに最適です",
+        "慣れてきたら『このプロジェクトの CLAUDE.md を作って』と頼み、別の SNS 用タグ生成など派生版を作るのも楽しいです",
+        "コピーボタンをつけるときは navigator.clipboard API を使いましょう"
+      ]
+    }
+  },
+  {
+    "id": "theme_014",
+    "title": "サムネイル用テキスト整形ツール",
+    "category": "sns",
+    "description": "長い文章をサムネ用の短い煽り文句に変換するテキストツール。",
+    "tags": ["ai_api", "sns", "creative", "beginner"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 3,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["sen", "tou", "honoo"],
+    "match_reason": {
+      "sen": "瞬発力のある言葉を生み出す、ひらめき派のあなた向けツールです。",
+      "tou": "コンテンツの顔となるサムネ文言を、質高く仕上げられます。",
+      "honoo": "視線を奪うインパクト文を大量生成できる、バズの武器です。"
+    },
+    "initial_prompt": {
+      "pitch": "サムネに載せる一言、何時間も悩みますよね。長文を放り込むだけで 5 つの煽り文句に変われば、選ぶだけになります。",
+      "starter_prompt": "Next.js + Claude API で、長文を入力すると YouTube サムネ用の短い煽り文句（全角 15 文字以内）を 5 パターン生成する Web アプリを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "文字数制限はプロンプトで『全角 15 文字以内、厳守』と書いてもズレることがあります。文字数カウントの表示を画面側でつけておくと確実です",
+        "生成結果の傾向がつかめてきたら『このプロジェクトの CLAUDE.md を作って』と頼み、自分のジャンルに最適化した拠点にしましょう",
+        "カラーパレットを提案してくれる機能を追加すると、デザイン判断まで拡張できます"
+      ]
+    }
+  },
+  {
+    "id": "theme_015",
+    "title": "SNS 投稿の予約一括登録",
+    "category": "sns",
+    "description": "スプレッドシートから SNS 投稿を一括予約するツール。",
+    "tags": ["automation", "sns", "intermediate", "api"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 6,
+    "tech_stack_summary": "Node.js + Google Sheets API + SNS API",
+    "best_for_types": ["tou", "honoo", "kan"],
+    "match_reason": {
+      "tou": "コミュニティへの継続発信を仕組み化できる、本格派のテーマです。",
+      "honoo": "発信ペースを爆速に保つ、量産プロデューサー向けのツールです。",
+      "kan": "投稿スケジュールとパフォーマンスを観察・分析する基盤になります。"
+    },
+    "initial_prompt": {
+      "pitch": "日々の投稿作業、まとめて仕込めたらどんなに楽か。スプレッドシートに書き貯めて、一括で予約できれば発信が続きます。",
+      "starter_prompt": "Node.js で、Google スプレッドシートに書き溜めた投稿内容（日時・本文・画像 URL）を読み取り、X にスケジュール投稿する仕組みを作りたいです。まず X の API 連携だけの最小構成から教えてください。",
+      "tips": [
+        "X API は有料プランが必要になりつつあります。最新の料金体系を確認してから進めましょう",
+        "拡張したくなったら『このプロジェクトの CLAUDE.md を作って』と頼んで、Instagram や Threads への拡張拠点にすると効率的です",
+        "SNS API のレート制限に注意。連続投稿する場合は待機時間を入れる設計が必須です"
+      ]
+    }
+  },
+  {
+    "id": "theme_016",
+    "title": "フォロワーのコメント整理ツール",
+    "category": "sns",
+    "description": "SNS のコメントをポジティブ・質問・その他で分類するツール。",
+    "tags": ["ai_api", "sns", "intermediate", "analysis"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 5,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["kan", "kyou", "tou"],
+    "match_reason": {
+      "kan": "コメント傾向を分析する、観察派のあなたにぴったりのテーマです。",
+      "kyou": "フォロワーとの対話を共創的に深める基盤になります。",
+      "tou": "コミュニティの声を整理して、次の発信に活かせるツールになります。"
+    },
+    "initial_prompt": {
+      "pitch": "コメントの返信、全部に反応するのは時間的に無理ですよね。AI が『質問』『応援』『要望』で仕分けてくれれば、優先度が一瞬で見えます。",
+      "starter_prompt": "Next.js + Claude API で、コメント一覧（CSV でアップロード）を『質問』『ポジティブ』『要望』『その他』に自動分類し、ダッシュボードで表示する Web アプリを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "バッチ処理になるので、大量コメントは API コストに注意しましょう",
+        "分類カテゴリを自分用にカスタマイズしたくなったら『このプロジェクトの CLAUDE.md を作って』と頼み、ジャンルに合わせて育てる拠点にすると良いです",
+        "Claude のバッチ API を使うとコストを削減できます"
+      ]
+    }
+  },
+  {
+    "id": "theme_017",
+    "title": "英単語クイズ CLI",
+    "category": "learning",
+    "description": "単語リストからランダムに 10 問出題してくれる自分専用クイズ CLI。",
+    "tags": ["cli", "beginner_friendly", "learning", "self"],
+    "difficulty": 1,
+    "difficulty_label": "超入門",
+    "estimated_hours": 2,
+    "tech_stack_summary": "Node.js のみ（外部サービス不要）",
+    "best_for_types": ["zen", "yuu", "ken"],
+    "match_reason": {
+      "zen": "自分のペースで学習を深める、静かな時間を支えてくれます。",
+      "yuu": "遊び感覚で勉強するゲーム化ツールとして楽しめます。",
+      "ken": "小さな CLI 開発から、学習のメタ構造を研究できます。"
+    },
+    "initial_prompt": {
+      "pitch": "単語帳アプリは長続きしませんよね。自分で作ると、語彙も増えるしプログラミングスキルも身につきます。",
+      "starter_prompt": "Node.js で英単語クイズ CLI を作りたいです。words.json に単語と訳を並べて、`quiz start` でランダムに 10 問出題してくれる形です。正答率の統計も表示したいです。最小構成から教えてください。",
+      "tips": [
+        "外部 API 不要なので、今日 30 分で形になります。プログラミング初体験にも最適",
+        "慣れてきたら『このプロジェクトの CLAUDE.md を作って』と頼んで、第二言語化や正答履歴保存の拠点にすると楽しいです",
+        "readline でインタラクティブな入力を扱うと、CLI の幅がぐっと広がります"
+      ]
+    }
+  },
+  {
+    "id": "theme_018",
+    "title": "読書メモ整理ツール",
+    "category": "learning",
+    "description": "メモ断片を本ごとにまとめ、引用ブロック付きの Markdown で出力するツール。",
+    "tags": ["local_file", "beginner", "learning", "self", "organization"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 4,
+    "tech_stack_summary": "Node.js + ローカルファイル",
+    "best_for_types": ["zen", "kan", "sou"],
+    "match_reason": {
+      "zen": "本との対話を深める、内省型のあなたに寄り添うツールです。",
+      "kan": "読んだ本から得た知識を観察・整理する、研究的な楽しみ方ができます。",
+      "sou": "メモを作品として紡ぎ出す、クリエイティブな整理プロセスが可能です。"
+    },
+    "initial_prompt": {
+      "pitch": "本を読んでもメモが散在して活かせない問題、ありますよね。本ごとに自動整理されれば、いつでも引用できる自分だけの知識庫になります。",
+      "starter_prompt": "Node.js で、散在する読書メモ（markdown ファイル）を読み込み、タイトル・ISBN・メモ・引用をパースして、本ごとに整理した Markdown を出力するツールを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "メモのフォーマットを最初に決めておくと、パースがぐっと楽になります",
+        "自分用に育ってきたら『このプロジェクトの CLAUDE.md を作って』と頼むと、書評生成機能などに拡張する拠点になります",
+        "frontmatter（markdown の先頭に書くメタデータ）で管理すると扱いやすいです"
+      ]
+    }
+  },
+  {
+    "id": "theme_019",
+    "title": "技術記事の要約 bot",
+    "category": "learning",
+    "description": "URL を渡すと記事の要約と学習ポイントを返す、学習効率化ツール。",
+    "tags": ["ai_api", "learning", "beginner", "web_scraping"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 4,
+    "tech_stack_summary": "Node.js + Claude API",
+    "best_for_types": ["ken", "kan", "shi_master"],
+    "match_reason": {
+      "ken": "技術記事から効率的に学ぶ、研究者気質のあなたにぴったりです。",
+      "kan": "情報のエッセンスを抽出して観察する、分析型のツールになります。",
+      "shi_master": "学んだ知識をチームに共有しやすい要約が生まれます。"
+    },
+    "initial_prompt": {
+      "pitch": "読みたい記事リストが積もっていませんか？要約と学習ポイントだけ先に見られれば、どれを深く読むかの判断が一瞬です。",
+      "starter_prompt": "Node.js で、URL を渡すと Web 記事を取得し、Claude API で『3 行要約』『学習ポイント 5 つ』『関連キーワード』を返す CLI ツールを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "スクレイピングの際は利用規約を確認。JSON や RSS が公開されている場合は優先的に使いましょう",
+        "要約精度に満足し始めたら『このプロジェクトの CLAUDE.md を作って』と頼んで、Notion 連携などへの拡張拠点にすると効率的です",
+        "mozilla/readability で記事本文だけを綺麗に抜き出すと、要約品質が上がります"
+      ]
+    }
+  },
+  {
+    "id": "theme_020",
+    "title": "ポモドーロタイマー",
+    "category": "learning",
+    "description": "25 分 + 5 分休憩のポモドーロタイマーをブラウザで実装する学習入門ツール。",
+    "tags": ["web_app", "beginner", "self", "time_management"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 3,
+    "tech_stack_summary": "Next.js + TypeScript",
+    "best_for_types": ["shitsu", "yuu", "shi_try"],
+    "match_reason": {
+      "shitsu": "スピード感を大事にする集中術を、スピーディに作れるテーマです。",
+      "yuu": "遊び心でデザインをこだわりつつ作れる、楽しい練習にもなります。",
+      "shi_try": "自分の集中スタイルに合わせて試行錯誤しやすいツールです。"
+    },
+    "initial_prompt": {
+      "pitch": "集中が続かない悩み、タイマーが解決してくれます。自分で作ったツールなら、愛着も湧いて継続率も上がります。",
+      "starter_prompt": "Next.js で、25 分集中 → 5 分休憩を繰り返すポモドーロタイマーを作りたいです。完了時に通知を出し、今日の累計ポモドーロ数を表示したいです。最小構成から教えてください。",
+      "tips": [
+        "通知には Web Notifications API を使います。HTTPS 環境でしか動かないので注意",
+        "機能が増えてきたら『このプロジェクトの CLAUDE.md を作って』と頼み、タスクメモ機能や統計機能への拡張拠点にすると良いです",
+        "音を鳴らすなら Web Audio API。簡単なビープ音から始めましょう"
+      ]
+    }
+  },
+  {
+    "id": "theme_021",
+    "title": "習慣トラッカー",
+    "category": "learning",
+    "description": "毎日の習慣をチェックして継続日数をグラフで可視化するアプリ。",
+    "tags": ["web_app", "beginner", "self", "visualization"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 5,
+    "tech_stack_summary": "Next.js + localStorage",
+    "best_for_types": ["zen", "kan", "takumi"],
+    "match_reason": {
+      "zen": "自分の成長を静かに積み上げる、じっくり派のあなたに合います。",
+      "kan": "自分の行動パターンを観察・分析する、メタ認知ツールになります。",
+      "takumi": "続けたい習慣を仕組み化して定着させる、設計力が活きるテーマです。"
+    },
+    "initial_prompt": {
+      "pitch": "習慣アプリは何十個あれど続かない。自分仕様で作れば、愛着で続けられて、可視化で達成感も味わえます。",
+      "starter_prompt": "Next.js で、毎日の習慣（読書・運動・瞑想など）をチェックして、継続日数をグラフで見られるアプリを作りたいです。データは localStorage に保存します。最小構成から教えてください。",
+      "tips": [
+        "最初はデータ保存を localStorage で済ませると、サーバー不要で手軽です",
+        "拡張したくなったら『このプロジェクトの CLAUDE.md を作って』と頼んで、クラウド同期やモチベーション通知などの拠点にしましょう",
+        "グラフは recharts や chart.js を使うと数行で綺麗なものが作れます"
+      ]
+    }
+  },
+  {
+    "id": "theme_022",
+    "title": "買い物リストアプリ",
+    "category": "learning",
+    "description": "家族と共有できるシンプルな買い物リストの Web アプリ。",
+    "tags": ["web_app", "beginner", "family", "organization"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 4,
+    "tech_stack_summary": "Next.js + Supabase",
+    "best_for_types": ["shi_try", "yuu", "ka"],
+    "match_reason": {
+      "shi_try": "家族の反応を見ながら改善していく、実験的なテーマに向きます。",
+      "yuu": "遊び心のある UI デザインを試せる、楽しい学習になります。",
+      "ka": "身近な人に価値を届ける、橋渡し役のあなたに合うテーマです。"
+    },
+    "initial_prompt": {
+      "pitch": "買い物メモが家族間で食い違う問題、リアルタイム同期で解決しませんか？簡単な仕組みで、ごくわずかな手間が消えます。",
+      "starter_prompt": "Next.js + Supabase で、家族と共有できる買い物リストの Web アプリを作りたいです。アイテム追加・チェック・削除ができ、リアルタイムに同期する形です。最小構成から教えてください。",
+      "tips": [
+        "Supabase のリアルタイム機能は設定が数行で済み、同期体験が感動的です",
+        "家族で使い始めたら『このプロジェクトの CLAUDE.md を作って』と頼んで、カテゴリ分けや予算管理への拡張拠点にすると楽しいです",
+        "モバイル操作が中心になるので、タップ領域を大きく設計しましょう"
+      ]
+    }
+  },
+  {
+    "id": "theme_023",
+    "title": "料理レシピ提案",
+    "category": "learning",
+    "description": "冷蔵庫の食材を入れるとレシピを 3 案提案してくれる AI ツール。",
+    "tags": ["ai_api", "creative", "intermediate", "daily_life"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 5,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["yuu", "kyou", "honoo"],
+    "match_reason": {
+      "yuu": "遊び心で毎日の献立を楽しめる、ワクワクするテーマです。",
+      "kyou": "家族やパートナーと一緒に食事の選択肢を広げる、共創的なツールです。",
+      "honoo": "見栄えのするレシピで SNS 映えも狙える、発信のネタにもなります。"
+    },
+    "initial_prompt": {
+      "pitch": "冷蔵庫を開けて 15 分悩む問題、AI が解決します。食材を投げ込めば、作れる料理 3 案が出てきて迷いが消えます。",
+      "starter_prompt": "Next.js + Claude API で、冷蔵庫にある食材リストを入力するとレシピを 3 案提案する Web アプリを作りたいです。調理時間や難易度も一緒に返す形で、最小構成から教えてください。",
+      "tips": [
+        "Claude には『手元にない食材は使わない』と明示的に指示しないと、欲張りなレシピが返ってきます",
+        "自分の好みが反映されてきたら『このプロジェクトの CLAUDE.md を作って』と頼んで、ダイエット特化版やお子さま向けへの拡張拠点にすると便利です",
+        "レシピは好みが個人差大きいので、調整できるパラメータ（和洋中、時間制限）を付けると実用性が跳ね上がります"
+      ]
+    }
+  },
+  {
+    "id": "theme_024",
+    "title": "チームの Slack 要約 bot",
+    "category": "team",
+    "description": "指定チャンネルの 1 日の流れを毎朝 AI がまとめて投稿する bot。",
+    "tags": ["slack", "ai_api", "team", "intermediate", "automation"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 6,
+    "tech_stack_summary": "Node.js + Slack API + Claude API",
+    "best_for_types": ["kyu", "ka", "shi_master"],
+    "match_reason": {
+      "kyu": "チームの情報共有を即座に楽にする、救世主的な価値があります。",
+      "ka": "情報の流れを整える仕組みで、組織の架け橋になれます。",
+      "shi_master": "チームの知見を体系化する仕組みを提供できます。"
+    },
+    "initial_prompt": {
+      "pitch": "朝イチ Slack の未読が 200 件で心が折れていませんか？AI が昨日の流れを 3 行で教えてくれれば、スッと始められます。",
+      "starter_prompt": "Node.js + Slack API + Claude API で、指定チャンネルの過去 24 時間の投稿を取得し、要約して毎朝チャンネルに投稿する bot を作りたいです。最小構成から教えてください。",
+      "tips": [
+        "要約に含めるポイントは「決定事項」「議論中」「ToDo」の 3 つに絞ると実用的です",
+        "チームで使い始めたら『このプロジェクトの CLAUDE.md を作って』と頼んで、部署別カスタマイズや重要度判定の拠点にすると良いです",
+        "スレッドの扱いに注意。メインチャンネルとスレッドは別に取得する必要があります"
+      ]
+    }
+  },
+  {
+    "id": "theme_025",
+    "title": "Notion 議事録自動生成",
+    "category": "team",
+    "description": "録音 → 文字起こし → Notion にきれいな議事録ページを自動作成するツール。",
+    "tags": ["notion", "ai_api", "team", "intermediate", "automation"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 7,
+    "tech_stack_summary": "Python + Whisper + Claude API + Notion API",
+    "best_for_types": ["ka", "shi_master", "kyou"],
+    "match_reason": {
+      "ka": "チームの知識を Notion に積み上げる、組織の設計者のあなたに最適。",
+      "shi_master": "議事録の標準化で、組織に知恵を伝える仕組みが作れます。",
+      "kyou": "チーム全員で知識を共創するプラットフォームを構築できます。"
+    },
+    "initial_prompt": {
+      "pitch": "議事録のフォーマット揃えと Notion への貼り付け、誰もやりたがりませんよね。最初から Notion に自動生成されれば、全員が幸せになります。",
+      "starter_prompt": "Python で、会議の音声ファイル（mp3）を Whisper で文字起こし → Claude API で議事録化 → Notion API で指定データベースに新規ページとして追加するスクリプトを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "Notion API は最初にインテグレーション作成とページ共有設定が必要。画面指示通りに進めれば OK",
+        "フォーマットが安定してきたら『このプロジェクトの CLAUDE.md を作って』と頼んで、プロジェクト別テンプレへの拡張拠点にしましょう",
+        "Notion のブロック構造は独特なので、最初は『段落 + 箇条書き』だけで始めるのが無難です"
+      ]
+    }
+  },
+  {
+    "id": "theme_026",
+    "title": "日報テンプレート生成",
+    "category": "team",
+    "description": "1 日のメモから上司に共有する日報を自動整形するツール。",
+    "tags": ["ai_api", "team", "beginner", "time_saving"],
+    "difficulty": 2,
+    "difficulty_label": "初級",
+    "estimated_hours": 4,
+    "tech_stack_summary": "Next.js + Claude API",
+    "best_for_types": ["ka", "dou", "ken"],
+    "match_reason": {
+      "ka": "組織内のコミュニケーションを整える、橋渡し役の得意分野です。",
+      "dou": "日報文化自体を小さく変える実験として、効果検証に向きます。",
+      "ken": "日々の業務を文章化するプロセスを、学びつつ効率化できます。"
+    },
+    "initial_prompt": {
+      "pitch": "日報を書く 15 分、毎日積み重なると月 5 時間。メモから自動整形されれば、その時間が自由に使えます。",
+      "starter_prompt": "Next.js + Claude API で、1 日の箇条書きメモを入力すると『今日の成果』『課題』『明日やること』の形式の日報に整形する Web アプリを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "自分の会社のフォーマットに合わせてプロンプトを調整することで精度が跳ね上がります",
+        "しっくりくる形になったら『このプロジェクトの CLAUDE.md を作って』と頼んで、週報版や月報版への拡張拠点にすると効率的です",
+        "Slack に直接投稿する機能をつけるとさらに便利。Webhook で簡単に実装できます"
+      ]
+    }
+  },
+  {
+    "id": "theme_027",
+    "title": "チームタスク集計ダッシュボード",
+    "category": "team",
+    "description": "スプレッドシート or Notion のタスクをメンバー別に可視化するダッシュボード。",
+    "tags": ["web_app", "team", "intermediate", "visualization"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 7,
+    "tech_stack_summary": "Next.js + Notion API / Sheets API",
+    "best_for_types": ["kyu", "kyou", "ka"],
+    "match_reason": {
+      "kyu": "チームの稼働状況を即座に把握できる、救世主系ツールです。",
+      "kyou": "メンバー全員で現状を共有する、共創のためのプラットフォームになります。",
+      "ka": "組織のワークフローを見える化する、設計者向けのテーマです。"
+    },
+    "initial_prompt": {
+      "pitch": "誰が何をやってるかわからない問題、ダッシュボードで一目瞭然になります。チームの生産性が可視化されると、会話の質も変わります。",
+      "starter_prompt": "Next.js で、Notion の特定データベース（タスク一覧）を取得し、メンバー別・進捗別に集計して見やすいダッシュボードで表示する Web アプリを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "最初は Notion API の叩き方を理解するところが山場。公式ドキュメントに丁寧なサンプルがあります",
+        "使い始めたら『このプロジェクトの CLAUDE.md を作って』と頼んで、フィルタリング機能や定期レポート化の拠点にすると便利です",
+        "データ取得は SWR や TanStack Query を使うとリアルタイム更新が綺麗に実装できます"
+      ]
+    }
+  },
+  {
+    "id": "theme_028",
+    "title": "社内 FAQ chatbot",
+    "category": "team",
+    "description": "社内規則・マニュアルを読み込ませて質問に答える RAG 型チャットボット。",
+    "tags": ["ai_api", "rag", "team", "intermediate"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 8,
+    "tech_stack_summary": "Next.js + Claude API + ベクトル検索",
+    "best_for_types": ["shi_master", "kan", "ka"],
+    "match_reason": {
+      "shi_master": "組織知を仕組み化して共有する、師の役割にぴったりのテーマです。",
+      "kan": "ドキュメントの情報構造を分析・整理する、研究的な楽しみがあります。",
+      "ka": "社員が迷わない仕組みを提供する、組織の設計者向けです。"
+    },
+    "initial_prompt": {
+      "pitch": "『これ〇〇さんに聞いて』で消耗する組織、FAQ bot に置き換えられます。知見が属人化せず、誰もが即解決できる仕組みです。",
+      "starter_prompt": "Next.js + Claude API で、社内マニュアル（Markdown ファイル複数）を読み込ませて、質問するとそこから回答する簡易 RAG チャットボットを作りたいです。まずはベクトル検索なしの最小構成（全文を Claude に渡す形）から教えてください。",
+      "tips": [
+        "ドキュメント量が少ない段階ではベクトル検索不要。全文を投げる方式で十分動きます",
+        "精度が要求されるようになってきたら『このプロジェクトの CLAUDE.md を作って』と頼み、ベクトル DB 導入などの拠点にすると段階的に発展できます",
+        "回答には必ず出典（どのドキュメントの何ページか）を付けると、信頼性と修正のしやすさが跳ね上がります"
+      ]
+    }
+  },
+  {
+    "id": "theme_029",
+    "title": "スケジュール調整ツール",
+    "category": "team",
+    "description": "複数メンバーの空き時間を自動集計して候補を提案するツール。",
+    "tags": ["google_api", "calendar", "team", "intermediate", "automation"],
+    "difficulty": 3,
+    "difficulty_label": "中級",
+    "estimated_hours": 6,
+    "tech_stack_summary": "Next.js + Google Calendar API",
+    "best_for_types": ["kyou", "dou", "kyu"],
+    "match_reason": {
+      "kyou": "チーム全員で時間を合わせるプロセスを共創できる、共働ツールです。",
+      "dou": "既存の調整文化を変える実験として、効果が分かりやすいテーマです。",
+      "kyu": "面倒な調整作業から全員を救う、救世主ツールになります。"
+    },
+    "initial_prompt": {
+      "pitch": "会議の候補日調整、これを無くすだけで月に何時間も節約できます。全員のカレンダーから空きを自動抽出すれば、やりとり 0 回で決まります。",
+      "starter_prompt": "Next.js + Google Calendar API で、複数メンバーのメールアドレスを入力すると、指定期間の空き時間を集計して会議候補を 3 つ提案するツールを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "FreeBusy API はカレンダーの中身を見せずに空き時間だけ取れるので、プライバシーに配慮できて便利です",
+        "チームで使い始めたら『このプロジェクトの CLAUDE.md を作って』と頼んで、Zoom 会議リンク自動生成など拡張の拠点にすると良いです",
+        "タイムゾーン処理は必ず最初に設計しましょう。海外メンバーがいる場合はここが最重要"
+      ]
+    }
+  },
+  {
+    "id": "theme_030",
+    "title": "チーム進捗共有カード",
+    "category": "team",
+    "description": "毎日の小さな進捗を絵文字付きで投稿してチームで励まし合うシンプルツール。",
+    "tags": ["web_app", "team", "beginner_friendly", "community"],
+    "difficulty": 1,
+    "difficulty_label": "超入門",
+    "estimated_hours": 3,
+    "tech_stack_summary": "Next.js + Supabase",
+    "best_for_types": ["ka", "kyu", "dou"],
+    "match_reason": {
+      "ka": "チームの気持ちを繋ぐ、組織の架け橋にぴったりのテーマです。",
+      "kyu": "メンバーの頑張りに気づける、救世主系の役割を果たします。",
+      "dou": "チーム文化を小さく変える、実験としてちょうどいいサイズです。"
+    },
+    "initial_prompt": {
+      "pitch": "リモートワークで『誰が何を頑張ってるか』見えない問題、シンプルな共有カードで解決しませんか？日報より軽く、継続しやすい文化が作れます。",
+      "starter_prompt": "Next.js + Supabase で、チームメンバーが 1 日の進捗を一言 + 絵文字で投稿し、全員の投稿がタイムラインで見られるシンプルな Web アプリを作りたいです。最小構成から教えてください。",
+      "tips": [
+        "超入門テーマなので、まずはこれで『Supabase と Next.js』の組み合わせを体感するのに最適です",
+        "チームに馴染んできたら『このプロジェクトの CLAUDE.md を作って』と頼んで、週次サマリー機能やリアクション機能への拡張拠点にすると良いです",
+        "反応（いいね、コメント）は最初から入れるとエンゲージメントが高まります"
+      ]
+    }
+  }
+]

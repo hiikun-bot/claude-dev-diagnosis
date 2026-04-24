@@ -1,0 +1,132 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "text": "今、一番時間を奪われている作業は？",
+      "hint": "毎日・毎週くり返していて「なんとかしたい」と思っているものを選んでください。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": ["A_C"]
+    },
+    {
+      "id": 2,
+      "text": "Claude Code やプログラミングの経験は？",
+      "hint": "正直にお答えください。未経験でも楽しめる設計になっています。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": []
+    },
+    {
+      "id": 3,
+      "text": "ツールを使うのは主に誰ですか？",
+      "hint": "作ったものを「誰が使うか」を想像してみてください。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": ["S_O"]
+    },
+    {
+      "id": 4,
+      "text": "作りたい成果物のイメージに一番近いのは？",
+      "hint": "最終的にどんな形で動いていてほしいか選んでください。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": ["A_C"]
+    },
+    {
+      "id": 5,
+      "text": "開発に取り組むとき、どちらのスタイルが好き？",
+      "hint": "「自分の性格的にこっち」という直感で選んでください。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": ["M_R"]
+    },
+    {
+      "id": 6,
+      "text": "使いたいデータや情報源は？",
+      "hint": "現実的に「今、自分の身の回りにある」ものを選んでください。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": []
+    },
+    {
+      "id": 7,
+      "text": "モチベーションの源泉は？",
+      "hint": "「これがあると頑張れる」という自分の原動力を。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": ["A_C", "F_L"]
+    },
+    {
+      "id": 8,
+      "text": "開発中、こんな瞬間が一番うれしい",
+      "hint": "「これだから続けられる」という瞬間を選んでください。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": ["F_L"]
+    },
+    {
+      "id": 9,
+      "text": "完成したらまず何をしたい？",
+      "hint": "作り終わった後の行動で、自然に思い浮かぶものを。",
+      "question_type": "single_choice",
+      "is_required": true,
+      "axis_focus": ["S_O"]
+    },
+    {
+      "id": 10,
+      "text": "いま一番めんどくさいと感じていること（任意）",
+      "hint": "自由記述です。診断結果の参考にし、またコミュニティの統計として集計されます（匿名）。",
+      "question_type": "free_text",
+      "is_required": false,
+      "axis_focus": []
+    }
+  ],
+  "choices": [
+    { "id": "q1_a", "question_id": 1, "label": "仕事のルーティン作業", "example": "メール処理、報告書作成、データ入力など", "weights": {"A_C": 3, "S_O": 1, "M_R": 1, "F_L": 1}, "sort_order": 1 },
+    { "id": "q1_b", "question_id": 1, "label": "SNS 投稿・運用",          "example": "コンテンツ作成、投稿管理、ネタ探し",   "weights": {"A_C": -3, "S_O": -1, "M_R": 0, "F_L": 0}, "sort_order": 2 },
+    { "id": "q1_c", "question_id": 1, "label": "情報収集・学習",          "example": "記事を読む、動画視聴、ノート整理",   "weights": {"A_C": -1, "S_O": 2, "M_R": 1, "F_L": -2}, "sort_order": 3 },
+    { "id": "q1_d", "question_id": 1, "label": "個人的な管理",            "example": "家計簿、スケジュール、ToDo",        "weights": {"A_C": 2, "S_O": 3, "M_R": 0, "F_L": 1}, "sort_order": 4 },
+
+    { "id": "q2_a", "question_id": 2, "label": "未経験",                  "example": "プログラミングに触れたことがない",   "weights": {"A_C": 0, "S_O": 0, "M_R": 0, "F_L": -1}, "sort_order": 1 },
+    { "id": "q2_b", "question_id": 2, "label": "少し触ったことがある",    "example": "HTML や簡単なスクリプトを見たことがある",     "weights": {"A_C": 0, "S_O": 0, "M_R": 0, "F_L": 0}, "sort_order": 2 },
+    { "id": "q2_c", "question_id": 2, "label": "自分で書ける",            "example": "Python や JavaScript で簡単なものを作れる", "weights": {"A_C": 0, "S_O": 0, "M_R": 1, "F_L": 1}, "sort_order": 3 },
+    { "id": "q2_d", "question_id": 2, "label": "業務で書いている",        "example": "仕事で日常的にコードを書く", "weights": {"A_C": 0, "S_O": -1, "M_R": 1, "F_L": 1}, "sort_order": 4 },
+
+    { "id": "q3_a", "question_id": 3, "label": "自分一人で使う",          "example": "家計簿・読書メモ・個人用自動化",     "weights": {"A_C": 0, "S_O": 3, "M_R": 0, "F_L": 0}, "sort_order": 1 },
+    { "id": "q3_b", "question_id": 3, "label": "家族・身近な人と使う",    "example": "家族カレンダー、買い物リスト",       "weights": {"A_C": 1, "S_O": 1, "M_R": 0, "F_L": 0}, "sort_order": 2 },
+    { "id": "q3_c", "question_id": 3, "label": "チームや同僚と使う",      "example": "社内ツール、業務効率化",             "weights": {"A_C": 2, "S_O": -3, "M_R": 1, "F_L": 1}, "sort_order": 3 },
+    { "id": "q3_d", "question_id": 3, "label": "不特定多数に使ってもらう","example": "SNS bot、公開 Web アプリ",           "weights": {"A_C": -2, "S_O": -2, "M_R": 0, "F_L": 0}, "sort_order": 4 },
+
+    { "id": "q4_a", "question_id": 4, "label": "毎日自動で動く仕組み",    "example": "朝起きたら自動で日報がSlackに投稿される、など", "weights": {"A_C": 3, "S_O": 0, "M_R": 1, "F_L": 1}, "sort_order": 1 },
+    { "id": "q4_b", "question_id": 4, "label": "Web アプリ",              "example": "ブラウザで誰でも触れるもの",         "weights": {"A_C": -2, "S_O": -2, "M_R": 1, "F_L": 1}, "sort_order": 2 },
+    { "id": "q4_c", "question_id": 4, "label": "コンテンツ生成ツール",    "example": "投稿文、記事、画像などを生成",       "weights": {"A_C": -3, "S_O": 0, "M_R": 0, "F_L": 1}, "sort_order": 3 },
+    { "id": "q4_d", "question_id": 4, "label": "通知・アラート型",        "example": "LINE や Slack に情報が届く",         "weights": {"A_C": 2, "S_O": -1, "M_R": -1, "F_L": 1}, "sort_order": 4 },
+
+    { "id": "q5_a", "question_id": 5, "label": "しっかり計画してから作る","example": "要件整理・設計してから手を動かす",   "weights": {"A_C": 0, "S_O": 0, "M_R": 3, "F_L": 1}, "sort_order": 1 },
+    { "id": "q5_b", "question_id": 5, "label": "ちょっと設計してから作る","example": "ざっくりメモだけ書いて進める",       "weights": {"A_C": 0, "S_O": 0, "M_R": 1, "F_L": 0}, "sort_order": 2 },
+    { "id": "q5_c", "question_id": 5, "label": "動かしながら考える",      "example": "とりあえず手を動かして改善",         "weights": {"A_C": 0, "S_O": 0, "M_R": -1, "F_L": 0}, "sort_order": 3 },
+    { "id": "q5_d", "question_id": 5, "label": "直感でどんどん試す",      "example": "思いついたらすぐ実行、合わなければ別の方法", "weights": {"A_C": 0, "S_O": 1, "M_R": -3, "F_L": -1}, "sort_order": 4 },
+
+    { "id": "q6_a", "question_id": 6, "label": "Gmail・メール",           "example": "受信箱の整理や転送など",             "weights": {"A_C": 2, "S_O": 1, "M_R": 0, "F_L": 0}, "sort_order": 1 },
+    { "id": "q6_b", "question_id": 6, "label": "Slack・Chatwork",         "example": "チームのコミュニケーション",         "weights": {"A_C": 2, "S_O": -2, "M_R": 0, "F_L": 0}, "sort_order": 2 },
+    { "id": "q6_c", "question_id": 6, "label": "Google スプレッドシート・Excel", "example": "表計算やデータ管理",           "weights": {"A_C": 1, "S_O": 1, "M_R": 1, "F_L": 0}, "sort_order": 3 },
+    { "id": "q6_d", "question_id": 6, "label": "SNS 投稿（X・Instagram など）", "example": "自分や他者の投稿データ",      "weights": {"A_C": -3, "S_O": -2, "M_R": 0, "F_L": 0}, "sort_order": 4 },
+    { "id": "q6_e", "question_id": 6, "label": "Web の記事・情報",        "example": "ブログ、ニュース、技術記事",         "weights": {"A_C": -1, "S_O": 0, "M_R": 0, "F_L": -1}, "sort_order": 5 },
+    { "id": "q6_f", "question_id": 6, "label": "手元のファイル",          "example": "PDF、画像、CSV など",                "weights": {"A_C": 1, "S_O": 2, "M_R": 1, "F_L": 0}, "sort_order": 6 },
+
+    { "id": "q7_a", "question_id": 7, "label": "時間が節約できる",        "example": "手作業がなくなる、効率化できる",     "weights": {"A_C": 3, "S_O": 1, "M_R": 0, "F_L": 2}, "sort_order": 1 },
+    { "id": "q7_b", "question_id": 7, "label": "新しいものを生み出せる",  "example": "作品や表現ができあがる",             "weights": {"A_C": -3, "S_O": 1, "M_R": 0, "F_L": 1}, "sort_order": 2 },
+    { "id": "q7_c", "question_id": 7, "label": "スキルや知識が身につく",  "example": "技術を学べる、詳しくなれる",         "weights": {"A_C": 0, "S_O": 0, "M_R": 1, "F_L": -3}, "sort_order": 3 },
+    { "id": "q7_d", "question_id": 7, "label": "人に喜ばれる",            "example": "誰かの役に立つ、感謝される",         "weights": {"A_C": 0, "S_O": -3, "M_R": 0, "F_L": 1}, "sort_order": 4 },
+
+    { "id": "q8_a", "question_id": 8, "label": "動くものが完成した瞬間",  "example": "「やった！動いた！」の感動",         "weights": {"A_C": 0, "S_O": 0, "M_R": 0, "F_L": 3}, "sort_order": 1 },
+    { "id": "q8_b", "question_id": 8, "label": "新しい知識を理解した瞬間","example": "「なるほど！こういうことか」の納得", "weights": {"A_C": 0, "S_O": 0, "M_R": 0, "F_L": -3}, "sort_order": 2 },
+    { "id": "q8_c", "question_id": 8, "label": "美しいコードが書けた瞬間","example": "「きれいに書けた」の満足",           "weights": {"A_C": 0, "S_O": 1, "M_R": 1, "F_L": -1}, "sort_order": 3 },
+    { "id": "q8_d", "question_id": 8, "label": "誰かから「助かる」と言われた瞬間", "example": "「ありがとう！」と言われる",  "weights": {"A_C": 1, "S_O": -3, "M_R": 0, "F_L": 1}, "sort_order": 4 },
+
+    { "id": "q9_a", "question_id": 9, "label": "自分でこっそり使う",      "example": "日々の業務に組み込んで活用",         "weights": {"A_C": 1, "S_O": 3, "M_R": 0, "F_L": 1}, "sort_order": 1 },
+    { "id": "q9_b", "question_id": 9, "label": "家族や友人に見せる",      "example": "身近な人に使ってもらう",             "weights": {"A_C": 0, "S_O": 1, "M_R": 0, "F_L": 0}, "sort_order": 2 },
+    { "id": "q9_c", "question_id": 9, "label": "チームに導入する",        "example": "社内や仕事仲間に展開",               "weights": {"A_C": 2, "S_O": -3, "M_R": 1, "F_L": 1}, "sort_order": 3 },
+    { "id": "q9_d", "question_id": 9, "label": "SNS で発信する",          "example": "作ったものを投稿してバズらせたい",   "weights": {"A_C": -3, "S_O": -2, "M_R": -1, "F_L": 1}, "sort_order": 4 }
+  ]
+}
